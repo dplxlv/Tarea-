@@ -1,0 +1,70 @@
+PASS 1
+PASS 2
+PASS 3
+PASS 4
+PASS 5
+volar: energ?a 85
+PASS 6
+Capacidad no soportada
+PASS 7
+Energ?a insuficiente
+PASS 8
+PASS 9
+PASS 10
+PASS 11
+PASS 12
+PASS 13
+PASS 14
+Total: 0
+Tipos: {}
+Capacidad 1: 0
+Capacidad 2: 0
+Capacidad 3: 0
+Capacidad 4: 0
+Capacidad 5: 0
+Capacidad 6: 0
+Una, dos, tres o m?s: [0, 0, 0]
+Promedios edad/peso/energ?a: 0.00 / 0.00 / 0.00
+Mayor edad: Ninguno
+Mayor peso: Ninguno
+Energ?a inferior a 20:
+Alimentaciones: 0
+PASS 15
+
+========== PARQUE DE FAUNA ==========
+1. Registrar animal
+2. Mostrar todos los animales
+3. Buscar por ID
+4. Buscar por nombre
+5. Modificar animal
+6. Eliminar animal
+7. Escuchar sonidos
+8. Clasificar por tipo
+9. Clasificar por capacidad
+10. Ejecutar actividad
+11. Alimentar animal
+12. Descansar
+13. Duplicar animal
+14. Mostrar varias capacidades
+15. Estad?sticas
+0. Salir
+Opci?n: Opci?n inv?lida
+
+========== PARQUE DE FAUNA ==========
+1. Registrar animal
+2. Mostrar todos los animales
+3. Buscar por ID
+4. Buscar por nombre
+5. Modificar animal
+6. Eliminar animal
+7. Escuchar sonidos
+8. Clasificar por tipo
+9. Clasificar por capacidad
+10. Ejecutar actividad
+11. Alimentar animal
+12. Descansar
+13. Duplicar animal
+14. Mostrar varias capacidades
+15. Estad?sticas
+0. Salir
+Opci?n: 
